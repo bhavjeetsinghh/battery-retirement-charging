@@ -68,4 +68,7 @@ per 1,000 cycles. Cp = 1, Cf = 6. Sensitivity: L = 10 and 40; Cf = 3 and 20.
 No direction is assumed.
 
 ## Amendment log
-(none yet)
+1. 2026-12-02, after the main results: the indicator D rose sharply at about cycle 100 in every cell, coinciding with a
+   test-protocol step visible as capacity recovery jumps at cycles 100, 300, 400, ... . As an EXPLORATORY analysis,
+   not part of the protocol, D was recomputed with baseline cycles 111-200 and decisions from cycle 201 (fixed c = 3 and
+   tuned c from the same grid). The pre-specified results are reported unchanged as the main results.
